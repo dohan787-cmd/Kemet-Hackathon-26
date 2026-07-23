@@ -1,0 +1,787 @@
+
+/* ==========================================
+            GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+            RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    width:100%;
+    height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+
+    background:
+    radial-gradient(circle at 20% 20%,rgba(57,123,255,.30),transparent 30%),
+    radial-gradient(circle at 80% 70%,rgba(0,200,255,.20),transparent 35%),
+    linear-gradient(
+    180deg,
+    #020617 0%,
+    #071329 40%,
+    #0A1C36 70%,
+    #07101F 100%
+    );
+
+}
+
+/* ==========================================
+                STARS
+========================================== */
+
+.stars{
+
+position:absolute;
+
+inset:0;
+
+background-image:
+
+radial-gradient(white 1.2px,transparent 1.2px),
+radial-gradient(#7DD3FC 1.5px,transparent 1.5px),
+radial-gradient(#FFE08A 1.2px,transparent 1.2px);
+
+background-size:
+
+120px 120px,
+180px 180px,
+250px 250px;
+
+animation:starsMove 180s linear infinite;
+
+opacity:.9;
+
+z-index:1;
+
+}
+
+/* ==========================================
+              TWINKLING
+========================================== */
+
+.twinkling{
+
+position:absolute;
+
+inset:0;
+
+background-image:
+
+radial-gradient(white 2px,transparent 2px);
+
+background-size:220px 220px;
+
+animation:twinkle 4s ease-in-out infinite alternate;
+
+opacity:.30;
+
+z-index:2;
+
+}
+
+/* ==========================================
+                MOON
+========================================== */
+
+.moon{
+
+position:absolute;
+
+top:70px;
+
+right:120px;
+
+width:110px;
+
+height:110px;
+
+border-radius:50%;
+
+background:#FFF7CC;
+
+box-shadow:
+
+0 0 30px #FFF8DD,
+
+0 0 80px rgba(255,248,210,.55),
+
+0 0 160px rgba(255,248,210,.25);
+
+z-index:3;
+
+}
+
+/* ==========================================
+                AURORA
+========================================== */
+
+.aurora{
+
+position:absolute;
+
+border-radius:50%;
+
+filter:blur(130px);
+
+opacity:.25;
+
+z-index:2;
+
+}
+
+.aurora1{
+
+width:450px;
+
+height:450px;
+
+background:#2563EB;
+
+left:-150px;
+
+top:-120px;
+
+animation:auroraLeft 12s ease-in-out infinite alternate;
+
+}
+
+.aurora2{
+
+width:550px;
+
+height:550px;
+
+background:#38BDF8;
+
+right:-200px;
+
+bottom:-180px;
+
+animation:auroraRight 15s ease-in-out infinite alternate;
+
+}
+
+/* ==========================================
+            SHOOTING STARS
+========================================== */
+
+.shooting-star{
+
+position:absolute;
+
+width:180px;
+
+height:2px;
+
+background:linear-gradient(90deg,#fff,transparent);
+
+transform:rotate(-35deg);
+
+box-shadow:0 0 20px white;
+
+opacity:0;
+
+z-index:4;
+
+}
+
+.s1{
+
+top:15%;
+
+left:-250px;
+
+animation:shoot 8s linear infinite;
+
+}
+
+.s2{
+
+top:45%;
+
+left:-300px;
+
+animation:shoot 11s linear infinite;
+
+animation-delay:3s;
+
+}
+
+.s3{
+
+top:65%;
+
+left:-220px;
+
+animation:shoot 13s linear infinite;
+
+animation-delay:7s;
+
+}
+
+/* ==========================================
+            GLASS HERO
+========================================== */
+
+.hero{
+
+position:relative;
+
+z-index:10;
+
+width:900px;
+
+max-width:90%;
+
+padding:60px;
+
+text-align:center;
+
+border-radius:35px;
+
+background:
+
+linear-gradient(
+135deg,
+rgba(255,255,255,.10),
+rgba(255,255,255,.05)
+);
+
+border:1px solid rgba(255,255,255,.15);
+
+backdrop-filter:blur(22px);
+
+box-shadow:
+
+0 0 60px rgba(0,0,0,.35),
+
+0 0 120px rgba(37,99,235,.15);
+
+overflow:hidden;
+
+}
+
+.hero::before{
+
+content:"";
+
+position:absolute;
+
+width:350px;
+
+height:350px;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.05);
+
+top:-150px;
+
+right:-120px;
+
+filter:blur(15px);
+
+}
+
+/* ==========================================
+              ANIMATION
+========================================== */
+
+@keyframes starsMove{
+
+to{
+
+background-position:0 -2000px;
+
+}
+
+}
+
+@keyframes twinkle{
+
+from{
+
+opacity:.20;
+
+}
+
+to{
+
+opacity:.45;
+
+}
+
+}
+
+@keyframes auroraLeft{
+
+to{
+
+transform:translate(100px,60px);
+
+}
+
+}
+
+@keyframes auroraRight{
+
+to{
+
+transform:translate(-120px,-70px);
+
+}
+
+}
+
+@keyframes shoot{
+
+0%{
+
+opacity:0;
+
+transform:translate(0,0) rotate(-35deg);
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+100%{
+
+opacity:0;
+
+transform:translate(1800px,700px) rotate(-35deg);
+
+}
+
+}
+/*==========================================
+            LOGO
+==========================================*/
+
+.logo{
+
+width:170px;
+
+margin-bottom:25px;
+
+animation:logoFloat 5s ease-in-out infinite;
+
+filter:
+drop-shadow(0 0 25px rgba(96,165,250,.8))
+drop-shadow(0 0 70px rgba(59,130,246,.4));
+
+transition:.5s;
+
+}
+
+.logo:hover{
+
+transform:scale(1.08) rotate(5deg);
+
+filter:
+drop-shadow(0 0 40px #7DD3FC)
+drop-shadow(0 0 90px #2563EB);
+
+}
+
+@keyframes logoFloat{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+/*==========================================
+          KEMET TITLE
+==========================================*/
+
+
+
+/*==========================================
+              BUTTONS
+==========================================*/
+
+.buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+margin-top:20px;
+
+margin-bottom:50px;
+
+flex-wrap:wrap;
+
+}
+
+button{
+
+padding:18px 45px;
+
+font-size:18px;
+
+font-weight:600;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+/* Primary */
+
+.primary{
+
+background:linear-gradient(135deg,#2563EB,#38BDF8);
+
+color:white;
+
+box-shadow:
+
+0 0 25px rgba(59,130,246,.5);
+
+}
+
+.primary:hover{
+
+transform:translateY(-8px) scale(1.05);
+
+box-shadow:
+
+0 0 50px rgba(56,189,248,.8);
+
+}
+
+/* Secondary */
+
+.secondary{
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.2);
+
+color:white;
+
+backdrop-filter:blur(12px);
+
+}
+
+.secondary:hover{
+
+background:rgba(255,255,255,.15);
+
+transform:translateY(-8px);
+
+}
+
+/*==========================================
+          TAG
+==========================================*/
+
+.tag{
+
+display:inline-block;
+
+padding:10px 22px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.12);
+
+color:#A5F3FC;
+
+font-size:15px;
+
+margin-bottom:25px;
+
+letter-spacing:1px;
+
+}
+/* ==========================================
+              FEATURES
+========================================== */
+
+.features{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+margin-top:60px;
+
+}
+
+/* ==========================================
+              CARD
+========================================== */
+
+.card{
+
+position:relative;
+
+padding:35px 25px;
+
+border-radius:28px;
+
+background:rgba(255,255,255,.06);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.12);
+
+overflow:hidden;
+
+cursor:pointer;
+
+transition:.5s;
+
+box-shadow:
+
+0 10px 30px rgba(0,0,0,.25);
+
+}
+
+/* Glow */
+
+.card::before{
+
+content:"";
+
+position:absolute;
+
+top:-100%;
+
+left:-100%;
+
+width:250%;
+
+height:250%;
+
+background:
+
+radial-gradient(circle,
+rgba(125,211,252,.25),
+transparent 60%);
+
+transition:.7s;
+
+}
+
+.card:hover::before{
+
+top:-40%;
+
+left:-40%;
+
+}
+
+/* Hover */
+
+.card:hover{
+
+transform:
+
+translateY(-15px)
+
+scale(1.04);
+
+box-shadow:
+
+0 0 40px rgba(56,189,248,.45),
+
+0 0 80px rgba(37,99,235,.25);
+
+border-color:
+
+rgba(125,211,252,.4);
+
+}
+
+/* Emoji */
+
+.card{
+
+font-size:50px;
+
+}
+
+/* Title */
+
+.card h3{
+
+margin-top:20px;
+
+color:white;
+
+font-size:24px;
+
+font-weight:700;
+
+}
+
+/* Text */
+
+.card span{
+
+display:block;
+
+margin-top:12px;
+
+color:#D6E8FF;
+
+font-size:15px;
+
+line-height:26px;
+
+}
+
+/* Decorative line */
+
+.card::after{
+
+content:"";
+
+position:absolute;
+
+bottom:0;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:0;
+
+height:3px;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+#38BDF8,
+
+#2563EB
+
+);
+
+transition:.5s;
+
+}
+
+.card:hover::after{
+
+width:100%;
+
+}
+
+/* ==========================================
+          RESPONSIVE
+========================================== */
+
+@media(max-width:950px){
+
+.features{
+
+grid-template-columns:1fr;
+
+gap:20px;
+
+}
+
+.hero{
+
+padding:35px;
+
+}
+
+.hero h1{
+
+font-size:50px;
+
+}
+
+.hero h2{
+
+font-size:22px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.logo{
+
+width:140px;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+button{
+
+width:220px;
+
+}
+
+}
